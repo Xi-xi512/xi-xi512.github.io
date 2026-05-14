@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f5f5; color: #333; line-height: 1.8; }
+        header { background: linear-gradient(135deg, #2c3e50, #3498db); color: white; padding: 60px 20px; text-align: center; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.1em; opacity: 0.85; }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        .post { background: white; border-radius: 8px; padding: 30px; margin-bottom: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+        .post h2 { color: #2c3e50; margin-bottom: 15px; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .post .date { color: #999; font-size: 0.9em; margin-bottom: 15px; }
+        .post img { max-width: 100%; border-radius: 6px; margin: 15px 0; display: block; }
+        .img-caption { text-align: center; color: #777; font-size: 0.9em; margin-bottom: 15px; font-style: italic; }
+        footer { text-align: center; padding: 30px; color: #999; font-size: 0.9em; }
+        nav { background: white; padding: 15px 0; box-shadow: 0 1px 5px rgba(0,0,0,0.1); position: sticky; top: 0; }
+        nav .nav-inner { max-width: 900px; margin: 0 auto; padding: 0 20px; display: flex; gap: 25px; }
+        nav a { color: #2c3e50; text-decoration: none; font-weight: 500; }
+        nav a:hover { color: #3498db; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>我的个人博客</h1>
+    <p>记录学习与生活的点滴</p>
+</header>
+
+<nav>
+    <div class="nav-inner">
+        <a href="#">首页</a>
+        <a href="#">关于</a>
+        <a href="#">归档</a>
+        <a href="#">联系</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <!-- 第一篇文章 -->
+    <article class="post">
+        <h2>GitHub Pages 搭建个人博客教程</h2>
+        <p class="date">2026年5月14日</p>
+
+        <p>GitHub Pages 是 GitHub 提供的一项免费静态网页托管服务。通过它，每个用户都可以快速搭建自己的个人网站或项目页面。本文将介绍如何使用 GitHub Pages 发布个人博客。</p>
+
+        <h3>步骤一：创建仓库</h3>
+        <p>在 GitHub 上创建一个名为 <code>用户名.github.io</code> 的仓库，这是 GitHub Pages 的默认域名格式。</p>
+
+        <h3>步骤二：上传页面文件</h3>
+        <p>将 HTML、CSS 和图片等文件上传到该仓库中，GitHub 会自动构建并发布你的网站。</p>
+
+        <!-- 图片1：绝对路径引用 -->
+        <img src="https://picsum.photos/800/400" alt="GitHub Pages示意图（绝对路径）">
+        <p class="img-caption">图1：GitHub Pages 搭建示意图（使用绝对路径引用：https://picsum.photos/800/400）</p>
+    </article>
+
+    <!-- 第二篇文章 -->
+    <article class="post">
+        <h2>图片路径引用方式详解</h2>
+        <p class="date">2026年5月14日</p>
+
+        <p>在 Web 开发中，引用图片有两种常见方式：<strong>绝对路径</strong>和<strong>相对路径</strong>。理解两者的区别对于正确展示网页内容至关重要。</p>
+
+        <h3>绝对路径</h3>
+        <p>绝对路径是从互联网上直接引用图片的完整 URL 地址。它的优点是无论网页放在哪里，都能正确加载图片；缺点是需要依赖外部服务器。</p>
+        <p>示例：<code>https://example.com/images/photo.png</code></p>
+
+        <!-- 图片2：相对路径引用 -->
+        <img src="./image/sample.png" alt="本地图片（相对路径）">
+        <p class="img-caption">图2：本地示例图片（使用相对路径引用：./image/sample.png）</p>
+
+        <h3>相对路径</h3>
+        <p>相对路径是相对于当前 HTML 文件位置的路径。它的优点是不依赖外部服务器，文件随项目一起管理；缺点是当文件结构改变时需要更新路径。</p>
+        <p>示例：<code>./image/sample.png</code> 表示当前目录下 image 文件夹中的图片。</p>
+    </article>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 我的个人博客 | Powered by GitHub Pages</p>
+</footer>
+
+</body>
+</html>
